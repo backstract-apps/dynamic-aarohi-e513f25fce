@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: dynamic-aarohi-e513f25fce-srv
+spec:
+  selector:
+    app: dynamic-aarohi-e513f25fce
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
